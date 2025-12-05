@@ -1,0 +1,4 @@
+- [x] Add file_picker import to lib/main.dart
+- [x] Modify _saveQrAsImage method to use file picker for choosing save location
+- [x] Modify _saveQrAsPdf method to use file picker for choosing save location
+- [ ] Test the changes by running the app
